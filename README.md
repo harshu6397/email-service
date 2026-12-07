@@ -44,7 +44,7 @@ A modern, feature-rich FastAPI microservice for sending emails with template man
 ## Architecture
 
 ```
-email-microservice/
+email-service/
 ├── main.py                 # FastAPI application entry point
 ├── api/
 │   └── index.py           # Vercel serverless handler
